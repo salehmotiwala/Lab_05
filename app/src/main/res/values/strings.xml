@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">Lab 05</string>
+    <string name="choose_base_currency">Choose Base Currency:</string>
+    <string name="fetch_data">Fetch Data</string>
 
     <string-array name="base_currencies">
         <item>USD</item>

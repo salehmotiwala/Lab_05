@@ -25,15 +25,16 @@
             android:layout_height="wrap_content"
             android:textColor="@color/black"
             android:textStyle="bold"
-            android:textSize="18dp"
+            android:textSize="18sp"
             android:layout_marginBottom="10dp"
-            android:text="Choose Base Currency:" />
+            android:text="@string/choose_base_currency" />
 
         <Spinner
             android:id="@+id/spinnerBaseCurrencies"
             android:layout_width="match_parent"
+            android:layout_height="wrap_content"
             android:layout_marginBottom="20dp"
-            android:layout_height="wrap_content" />
+            android:minHeight="48dp" />
 
         <Button
             android:id="@+id/buttonFetch"
@@ -41,12 +42,13 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="20dp"
-            android:text="Fetch Data" />
+            android:text="@string/fetch_data" />
 
         <Spinner
             android:id="@+id/spinnerFilter"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:visibility="gone"
             android:layout_marginBottom="20dp" />
 
