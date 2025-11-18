@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab 05</string>
+
+    <string-array name="base_currencies">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>GBP</item>
+    </string-array>
+</resources>
